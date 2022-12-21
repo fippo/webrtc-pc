@@ -5969,12 +5969,9 @@ interface RTCSessionDescription {
           </h4>
           <p>
             This interface describes an ICE candidate, described in [[RFC5245]]
-            Section 2. Other than {{RTCIceCandidateInit/candidate}},
-            {{RTCIceCandidateInit/sdpMid}},
-            {{RTCIceCandidateInit/sdpMLineIndex}}, and
-            {{RTCIceCandidateInit/usernameFragment}}, the remaining attributes
-            are derived from parsing the {{RTCIceCandidateInit/candidate}}
-            member in <var>candidateInitDict</var>, if it is well formed.
+            Section 2. Attributes defined in section 15.1 of [[RFC5245]] are
+            derived from parsing the {{RTCIceCandidateInit/candidate}} member
+            in <var>candidateInitDict</var>, if it is well formed.
           </p>
           <div>
             <pre class="idl" data-tests="idlharness.https.window.js" id="webidl-rtcicecandidate">[Exposed=Window]
@@ -6106,9 +6103,6 @@ interface RTCIceCandidate {
               <h2>
                 Attributes
               </h2>
-              <p>
-                Most attributes below are defined in section 15.1 of [[RFC5245]].
-              </p>
               <dl data-link-for="RTCIceCandidate" data-dfn-for=
               "RTCIceCandidate" class="attributes"  id="rtcicecandidate-attributes">
                 <dt data-tests="">
